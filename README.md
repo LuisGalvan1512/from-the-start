@@ -1,4 +1,4 @@
-# From The Start - Karaoke
+# From The Start
 
 Una experiencia web interactiva y envolvente de karaoke para la canción "From The Start" de Laufey, con resaltado sincronizado de letras, efectos visuales dinámicos y animaciones suaves.
 
