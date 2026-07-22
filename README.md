@@ -2,6 +2,8 @@
 
 Una experiencia web interactiva y envolvente de karaoke para la canción "From The Start" de Laufey, con resaltado sincronizado de letras, efectos visuales dinámicos y animaciones suaves.
 
+https://from-the-start.vercel.app/
+
 ## Características
 
 - **Letras de karaoke sincronizadas**: Resaltado por carácter sincronizado con los tiempos de audio, con palabras actuales en tamaño grande (hasta 600px en escritorio) y letras siguientes en tonos más tenues.
